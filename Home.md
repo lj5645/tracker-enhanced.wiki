@@ -14,8 +14,8 @@ auto-ban, Prometheus metrics and systemd packaging.
 
 | Page | Contents |
 |---|---|
-| [Getting Started](Getting-Started) | Download, runtime requirements, first run |
-| [Configuration](Configuration) | TOML layout, key options |
+| [Getting Started](Getting-Started) | Download, requirements, full systemd install, FAQ |
+| [Configuration](Configuration) | **Every option** with defaults, startup validations, full example, usage and troubleshooting |
 | [Features](Features) | Banning, client checks, request filtering, auto-ban |
 | [Monitoring](Monitoring) | Prometheus metrics and Grafana dashboard |
 | [Performance Tuning](Performance-Tuning) | Kernel tuning, NOTRACK, multi-distro script |

@@ -13,8 +13,8 @@
 
 | 页面 | 内容 |
 |---|---|
-| [快速开始](Getting-Started-zh) | 下载、运行环境要求、首次启动 |
-| [配置说明](Configuration-zh) | 配置文件结构、关键配置项 |
+| [快速开始](Getting-Started-zh) | 下载、环境要求、从零安装（systemd）、常见问题 |
+| [配置说明](Configuration-zh) | **全部配置项**（默认值、启动校验、完整示例、使用方法与排错） |
 | [增强功能](Features-zh) | IP 封禁、客户端封禁、请求过滤、自动封禁 |
 | [监控](Monitoring-zh) | Prometheus 指标与 Grafana 面板 |
 | [性能调优](Performance-Tuning-zh) | 内核参数、NOTRACK、多发行版调优脚本 |
